@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+ui/node_modules/
+ui/dist/
+artifacts/
+dist/
+.tools/
+*.user
+**/*.tsbuildinfo

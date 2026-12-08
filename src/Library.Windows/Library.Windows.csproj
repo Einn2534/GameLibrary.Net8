@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>GameLibrary.Windows</AssemblyName>
+    <PublishReadyToRun>true</PublishReadyToRun>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Library.Core/Library.Core.csproj" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+    <Compile Include="../Library.Host/AudioSessionVolumeService.cs" Link="AudioSessionVolumeService.cs" />
+    <EmbeddedResource Include="NativeEnglish.json" LogicalName="Library.Windows.NativeEnglish.json" />
+    <EmbeddedResource Include="CoreEnglish.json" LogicalName="Library.Windows.CoreEnglish.json" />
+  </ItemGroup>
+</Project>
